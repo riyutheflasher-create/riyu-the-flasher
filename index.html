@@ -260,7 +260,7 @@
 
         /* Hero Header */
         header {
-            padding: 34px 16px 24px;
+            padding: 34px 16px 20px;
             text-align: center;
             position: relative;
         }
@@ -1064,6 +1064,7 @@
         <h2 style="font-family:'Bebas Neue', sans-serif; color:#ffffff; margin:0; letter-spacing:1.5px; font-size: 24px;">RIYU NAVIGATION</h2>
         <i class="fas fa-times" id="closeDrawer" style="cursor:pointer; font-size:18px; color:#94a3b8;" role="button" aria-label="Close menu"></i>
     </div>
+    <a href="#hot-now" class="drawer-link" id="drawerHotNowLink"><i class="fas fa-tv"></i> HOT NOW SHOWCASE</a>
     <a href="updates.html" class="drawer-link"><i class="fas fa-rss"></i> REGULAR UPDATES</a>
     <a href="pricelist.html" class="drawer-link"><i class="fas fa-file-invoice-dollar"></i> PRICE LIST</a>
     <a href="https://t.me/RIYUAUTHSERVICES" class="drawer-link" target="_blank" rel="noopener"><i class="fab fa-telegram"></i> TELEGRAM CHANNEL</a>
@@ -1072,7 +1073,7 @@
 
 <div class="king-bar">
     <button class="drawer-toggle" id="openDrawer" aria-label="Open menu"><i class="fas fa-bars"></i></button>
-    OFFICIAL REMOTE SOFTWARE &amp; AUTHENTICATION PORTAL
+    OFFICIAL REMOTE SOFTWARE & AUTHENTICATION PORTAL
 </div>
 
 <div class="top-info-bar">
@@ -1085,7 +1086,7 @@
         <img src="profile.png" class="profile-pic" alt="RIYU Profile Portrait">
     </div>
     <h1 class="brand-name">RIYU THE FLASHER</h1>
-    <p class="hero-subtitle">Remote Firmware Flashing, Global ROM Conversion, Bootloader Unlock &amp; Authorized Unbrick Support</p>
+    <p class="hero-subtitle">Remote Firmware Flashing, Global ROM Conversion, Bootloader Unlock & Authorized Unbrick Support</p>
     <div class="btn-group">
         <a href="https://wa.me/8801861845006" class="btn whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WHATSAPP</a>
         <a href="https://t.me/RIYUAUTHSERVICES" class="btn telegram" target="_blank" rel="noopener"><i class="fab fa-telegram"></i> TELEGRAM</a>
@@ -1098,29 +1099,71 @@
 
 <main class="container">
 
+    <!-- HOT NOW MONITOR BILLBOARD (MOVED RIGHT BELOW SOCIAL MEDIA LINKS) -->
+    <section id="hot-now" class="yellow-section">
+        <h2 class="section-title">HOT NOW <span class="hot-badge"><i class="fas fa-tv"></i> MONITOR BILLBOARD</span></h2>
+        <div class="monitor-shell">
+            <div class="monitor-bezel">
+                <div class="monitor-topbar">
+                    <div class="monitor-title-wrap">
+                        <span class="billboard-pill"><i class="fas fa-circle" style="font-size: 7px;"></i> CONTINUOUS LOOP</span>
+                        <h3 id="billboardTitle">XIAOMI 18 PRO MAX (MADRID) INSTANT BOOTLOADER UNLOCK & CHINA TO GLOBAL ROM</h3>
+                    </div>
+                    <div class="monitor-controls">
+                        <button type="button" class="monitor-btn" id="replayBillboardBtn"><i class="fas fa-rotate-right"></i> LOOP / RELOAD</button>
+                        <a href="https://www.youtube.com/watch?v=bE1l48qiTko" class="monitor-btn" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> WATCH ON YOUTUBE</a>
+                    </div>
+                </div>
+
+                <div class="monitor-screen">
+                    <iframe
+                        id="billboardPlayer"
+                        src="https://www.youtube.com/embed/bE1l48qiTko?autoplay=1&mute=1&loop=1&playlist=bE1l48qiTko&playsinline=1&rel=0"
+                        title="XIAOMI 18 PRO MAX (MADRID) INSTANT BOOTLOADER UNLOCK & CHINA TO GLOBAL ROM"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <div class="monitor-footer-bar">
+                    <span><i class="fas fa-display" style="color: var(--accent); margin-right: 6px;"></i>Autoplay starts muted per browser policy; click video controls for sound.</span>
+                    <span><i class="fas fa-bolt" style="color: var(--gold); margin-right: 5px;"></i>Remote Auth & Unlock Showcase</span>
+                </div>
+            </div>
+            <div class="monitor-stand-neck"></div>
+            <div class="monitor-stand-base"></div>
+        </div>
+    </section>
+
     <!-- SECTION 1: XIAOMI CHINA TO GLOBAL -->
     <section class="yellow-section">
         <h2 class="section-title"><span class="xiaomi-tag">XIAOMI</span> CHINA TO GLOBAL <span class="hot-badge">HOT</span></h2>
         <div class="model-flex-container">
             <div class="model-horizontal-flex">
                 <div class="tile">
+                    <h4 class="hl-red">XIAOMI 18 PRO / 18 PRO MAX</h4>
+                    <p>Bootloader Unlock & Global ROM Service</p>
+                    <a href="https://t.me/RIYUAUTHSERVICES" class="tile-action-btn" target="_blank" rel="noopener"><i class="fas fa-unlock"></i> UNLOCK & CONVERT</a>
+                </div>
+                <div class="tile">
                     <h4 class="hl-red">XIAOMI 15 / 17 SERIES</h4>
-                    <p>Global ROM &amp; Flash Support</p>
+                    <p>Global ROM & Flash Support</p>
                     <a href="15convert.html" class="tile-action-btn"><i class="fas fa-microchip"></i> 15/17 CONVERT</a>
                 </div>
                 <div class="tile">
                     <h4 class="hl-red">XIAOMI 13 SERIES</h4>
-                    <p>Standard, Pro &amp; Ultra</p>
+                    <p>Standard, Pro & Ultra</p>
                     <a href="13seriesconvert.html" class="tile-action-btn"><i class="fas fa-download"></i> ROM FLASH</a>
                 </div>
                 <div class="tile">
                     <h4 class="hl-gold">REDMI NOTE 15 SERIES</h4>
-                    <p>Note 15, Pro &amp; Pro+</p>
+                    <p>Note 15, Pro & Pro+</p>
                     <a href="REDMINOTE15SERIES.html" class="tile-action-btn"><i class="fas fa-fire"></i> DISCOVER ROM</a>
                 </div>
                 <div class="tile">
-                    <h4 class="hl-cyan">REDMI K &amp; F8 SERIES</h4>
-                    <p>K Series &amp; Global Conversion</p>
+                    <h4 class="hl-cyan">REDMI K & F8 SERIES</h4>
+                    <p>K Series & Global Conversion</p>
                     <a href="K_SERIES.html" class="tile-action-btn"><i class="fas fa-bolt"></i> GET CONVERT</a>
                 </div>
                 <div class="tile">
@@ -1132,18 +1175,18 @@
                     </div>
                 </div>
             </div>
-            <div class="waiting-box">ALL CHINESE CONVERSIONS &amp; AUTH UNBRICK AVAILABLE VIA REMOTE FLASHING</div>
+            <div class="waiting-box">XIAOMI 18 PRO / 18 PRO MAX BOOTLOADER UNLOCK & GLOBAL ROM SERVICE • ALL CHINESE CONVERSIONS VIA REMOTE FLASHING</div>
         </div>
     </section>
 
     <!-- SECTION 2: REDMAGIC -->
     <section class="yellow-section">
-        <h2 class="section-title"><span class="redmagic-tag">REDMAGIC</span> BOOTLOADER UNLOCK &amp; ROM CONVERT <span class="live-badge">FAST</span></h2>
+        <h2 class="section-title"><span class="redmagic-tag">REDMAGIC</span> BOOTLOADER UNLOCK & ROM CONVERT <span class="live-badge">FAST</span></h2>
         <div class="model-flex-container theme-redmagic">
             <div class="model-horizontal-flex">
                 <div class="tile">
                     <h4>REDMAGIC 11 SERIES</h4>
-                    <p>11 Pro &amp; 11 Air<br>Unlock &amp; Repair</p>
+                    <p>11 Pro & 11 Air<br>Unlock & Repair</p>
                     <div class="flex-split-buttons">
                         <a href="https://youtube.com/@riyutheflasher" class="tile-action-btn" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> VIDEO 1</a>
                         <a href="https://youtube.com/@riyutheflasher" class="tile-action-btn" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> VIDEO 2</a>
@@ -1151,16 +1194,16 @@
                 </div>
                 <div class="tile">
                     <h4>REDMAGIC 9 SERIES</h4>
-                    <p>9 Pro, 9 Pro+ &amp; 9S Pro<br>Fast Region Switch</p>
+                    <p>9 Pro, 9 Pro+ & 9S Pro<br>Fast Region Switch</p>
                     <a href="https://t.me/RIYUAUTHSERVICES" class="tile-action-btn" target="_blank" rel="noopener"><i class="fas fa-unlock"></i> REQUEST SERVICE</a>
                 </div>
                 <div class="tile">
                     <h4>REDMAGIC 8 SERIES</h4>
-                    <p>8 Pro, 8 Pro+ &amp; 8S Pro<br>Global ROM &amp; Network</p>
+                    <p>8 Pro, 8 Pro+ & 8S Pro<br>Global ROM & Network</p>
                     <a href="https://wa.me/8801861845006" class="tile-action-btn" target="_blank" rel="noopener"><i class="fas fa-wrench"></i> REPAIR FLASH</a>
                 </div>
                 <div class="tile">
-                    <h4>REDMAGIC 7 &amp; OLDER</h4>
+                    <h4>REDMAGIC 7 & OLDER</h4>
                     <p>Legacy Models<br>Brick Recovery</p>
                     <a href="https://t.me/RIYUAUTHSERVICES" class="tile-action-btn" target="_blank" rel="noopener"><i class="fas fa-life-ring"></i> RECOVER DEVICE</a>
                 </div>
@@ -1179,30 +1222,30 @@
 
     <!-- SECTION 3: ONEPLUS & OPPO GLOBAL ROM CONVERT + AUTH -->
     <section class="yellow-section">
-        <h2 class="section-title">ONEPLUS &amp; <span class="oppo-tag">OPPO</span> GLOBAL ROM CONVERT &amp; AUTH <span class="live-badge">VERIFIED</span></h2>
+        <h2 class="section-title">ONEPLUS & <span class="oppo-tag">OPPO</span> GLOBAL ROM CONVERT & AUTH <span class="live-badge">VERIFIED</span></h2>
         <div class="model-flex-container theme-cyan">
             <div class="model-horizontal-flex">
                 <div class="tile">
                     <h4>ONEPLUS 15 SERIES</h4>
-                    <p>Global ROM Convert<br>&amp; EDL Unbrick</p>
+                    <p>Global ROM Convert<br>& EDL Unbrick</p>
                     <a href="unbrick_oneplus_15.html" class="tile-action-btn"><i class="fas fa-shuffle"></i> GLOBAL CONVERT</a>
                 </div>
                 <div class="tile">
                     <h4>OPPO X9 ULTRA / X9 PRO</h4>
-                    <p>Global ROM Convert<br>&amp; Region Fix</p>
+                    <p>Global ROM Convert<br>& Region Fix</p>
                     <a href="https://t.me/RIYUAUTHSERVICES" class="tile-action-btn" target="_blank" rel="noopener"><i class="fas fa-globe"></i> OPPO X9 CONVERT</a>
                 </div>
                 <div class="tile">
                     <h4>OP12 / 13 SERIES</h4>
-                    <p>OnePlus 13, 12 &amp; 12R<br>Region Switch Logs</p>
+                    <p>OnePlus 13, 12 & 12R<br>Region Switch Logs</p>
                     <div class="flex-split-buttons">
                         <a href="https://youtube.com/@riyutheflasher" class="tile-action-btn" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> VID 1</a>
                         <a href="https://youtube.com/@riyutheflasher" class="tile-action-btn" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> VID 2</a>
                     </div>
                 </div>
                 <div class="tile">
-                    <h4>ONEPLUS 11 / 10 &amp; NORD</h4>
-                    <p>Flagship, Nord &amp; Ace<br>OS Transformation</p>
+                    <h4>ONEPLUS 11 / 10 & NORD</h4>
+                    <p>Flagship, Nord & Ace<br>OS Transformation</p>
                     <a href="https://wa.me/8801861845006" class="tile-action-btn" target="_blank" rel="noopener"><i class="fas fa-bolt-lightning"></i> UNBRICK NOW</a>
                 </div>
                 <div class="tile">
@@ -1214,19 +1257,19 @@
                     </div>
                 </div>
             </div>
-            <div class="waiting-box">ONEPLUS 15 SERIES &amp; OPPO X9 ULTRA / X9 PRO GLOBAL ROM CONVERSION • AUTH UNBRICK</div>
+            <div class="waiting-box">ONEPLUS 15 SERIES & OPPO X9 ULTRA / X9 PRO GLOBAL ROM CONVERSION • AUTH UNBRICK</div>
         </div>
     </section>
 
     <!-- DISTINCT TRUSTPILOT & IDENTIFIER SECTION -->
     <section class="yellow-section">
-        <h2 class="section-title">CLIENT TRUST &amp; DEVICE VERIFICATION <span class="live-badge"><i class="fas fa-shield-check"></i> TRUSTPILOT</span></h2>
+        <h2 class="section-title">CLIENT TRUST & DEVICE VERIFICATION <span class="live-badge"><i class="fas fa-shield-check"></i> TRUSTPILOT</span></h2>
         <div class="trust-distinct-grid">
             <div class="trustpilot-spotlight">
                 <div class="tp-header-row">
                     <div>
                         <h4><i class="fas fa-star" style="color: var(--emerald); margin-right: 6px;"></i>Trustpilot Client Feedback</h4>
-                        <p>Verified remote flashing, ROM conversion &amp; bootloader unlock reputation</p>
+                        <p>Verified remote flashing, ROM conversion & bootloader unlock reputation</p>
                     </div>
                     <span class="tp-score-chip"><i class="fas fa-check-circle"></i> RATED EXCELLENT</span>
                 </div>
@@ -1248,7 +1291,7 @@
 
             <div class="identifier-sidecard">
                 <div>
-                    <h4><i class="fas fa-barcode" style="margin-right: 6px;"></i>IMEI &amp; Region Checker</h4>
+                    <h4><i class="fas fa-barcode" style="margin-right: 6px;"></i>IMEI & Region Checker</h4>
                     <p>Verify model region, SKU status, and unlock eligibility before booking a remote session.</p>
                 </div>
                 <a href="https://iunlocker.com/en/check_imei_xiaomi.php" class="imei-glow-btn" target="_blank" rel="noopener"><i class="fas fa-magnifying-glass"></i> LAUNCH IDENTIFIER TOOL</a>
@@ -1258,11 +1301,11 @@
 
     <!-- SECTION 4: XIAOMI BOOTLOADER UNLOCK & AUTH (MINIMAL) -->
     <section class="yellow-section">
-        <h2 class="section-title"><span class="xiaomi-tag">XIAOMI</span> BOOTLOADER UNLOCK &amp; AUTH <span class="live-badge">ONLINE</span></h2>
+        <h2 class="section-title"><span class="xiaomi-tag">XIAOMI</span> BOOTLOADER UNLOCK & AUTH <span class="live-badge">ONLINE</span></h2>
         <div class="model-flex-container">
             <div><div class="status-badge"><div class="pulse-dot"></div> AUTH SERVER ONLINE</div></div>
             <p style="color: var(--accent); font-weight: 700; font-size: 12px; font-family: 'Space Grotesk', sans-serif; margin: 4px 0 14px; text-transform: uppercase; letter-spacing: 0.8px;">
-                ALL SUPPORTED MTK &amp; QUALCOMM PLATFORMS • ALL SECURITY PATCHES
+                ALL SUPPORTED MTK & QUALCOMM PLATFORMS • ALL SECURITY PATCHES
             </p>
 
             <div class="model-horizontal-flex">
@@ -1273,11 +1316,11 @@
                 </div>
                 <div class="tile">
                     <h4 class="hl-gold">GLOBAL ROM CONVERT</h4>
-                    <p>Xiaomi, OnePlus 15 Series<br>&amp; Oppo X9 Ultra / X9 Pro</p>
+                    <p>Xiaomi 18 Pro / 18 Pro Max,<br>OnePlus 15 & Oppo X9</p>
                     <a href="pricelist.html" class="tile-action-btn"><i class="fas fa-file-invoice-dollar"></i> VIEW PRICING</a>
                 </div>
                 <div class="tile">
-                    <h4 class="hl-cyan">AUTH FLASH &amp; UNBRICK</h4>
+                    <h4 class="hl-cyan">AUTH FLASH & UNBRICK</h4>
                     <p>EDL / Fastboot Recovery<br>Remote Live Session</p>
                     <a href="https://wa.me/8801861845006" class="tile-action-btn" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> BOOK SESSION</a>
                 </div>
@@ -1286,57 +1329,19 @@
         </div>
     </section>
 
-    <!-- HOT NOW MONITOR BILLBOARD (LOWER SECTION) -->
-    <section id="hot-now" class="yellow-section">
-        <h2 class="section-title">HOT NOW <span class="hot-badge"><i class="fas fa-tv"></i> MONITOR BILLBOARD</span></h2>
-        <div class="monitor-shell">
-            <div class="monitor-bezel">
-                <div class="monitor-topbar">
-                    <div class="monitor-title-wrap">
-                        <span class="billboard-pill"><i class="fas fa-circle" style="font-size: 7px;"></i> CONTINUOUS LOOP</span>
-                        <!-- Edit the text inside #billboardTitle anytime to change the monitor title -->
-                        <h3 id="billboardTitle">K100 PRO BOOTLOADER UNLOCK</h3>
-                    </div>
-                    <div class="monitor-controls">
-                        <button type="button" class="monitor-btn" id="replayBillboardBtn"><i class="fas fa-rotate-right"></i> LOOP / RELOAD</button>
-                        <a href="https://youtu.be/ck9ghuy6lTU?si=ueWQFvMDWYiep_Jm" class="monitor-btn" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> WATCH ON YOUTUBE</a>
-                    </div>
-                </div>
-
-                <div class="monitor-screen">
-                    <iframe
-                        id="billboardPlayer"
-                        src="https://www.youtube.com/embed/ck9ghuy6lTU?autoplay=1&mute=1&loop=1&playlist=ck9ghuy6lTU&playsinline=1&rel=0"
-                        title="K100 PRO BOOTLOADER UNLOCK"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerpolicy="strict-origin-when-cross-origin"
-                        allowfullscreen>
-                    </iframe>
-                </div>
-
-                <div class="monitor-footer-bar">
-                    <span><i class="fas fa-display" style="color: var(--accent); margin-right: 6px;"></i>Autoplay starts muted per browser policy; click video controls for sound.</span>
-                    <span><i class="fas fa-bolt" style="color: var(--gold); margin-right: 5px;"></i>Remote Auth &amp; Unlock Showcase</span>
-                </div>
-            </div>
-            <div class="monitor-stand-neck"></div>
-            <div class="monitor-stand-base"></div>
-        </div>
-    </section>
-
     <!-- SECTION 5: MI CLOUD PERMANENT REMOVAL & FLASH (MINIMAL) -->
     <section class="yellow-section">
-        <h2 class="section-title">MI CLOUD PERMANENT REMOVAL &amp; FLASH <span class="live-badge">SERVER</span></h2>
+        <h2 class="section-title">MI CLOUD PERMANENT REMOVAL & FLASH <span class="live-badge">SERVER</span></h2>
         <div class="model-flex-container">
             <div class="model-horizontal-flex">
                 <div class="tile">
                     <h4 class="hl-red">MI ACCOUNT REMOVAL</h4>
-                    <p>Server-Based Permanent Clear<br>Supported Global &amp; CN Devices</p>
+                    <p>Server-Based Permanent Clear<br>Supported Global & CN Devices</p>
                     <a href="https://t.me/RIYUAUTHSERVICES" class="tile-action-btn" target="_blank" rel="noopener"><i class="fas fa-shield-halved"></i> CHECK ELIGIBILITY</a>
                 </div>
                 <div class="tile">
-                    <h4 class="hl-gold">FIRMWARE &amp; UNBRICK</h4>
-                    <p>Clean Stock Flashing<br>&amp; Bootloop Recovery</p>
+                    <h4 class="hl-gold">FIRMWARE & UNBRICK</h4>
+                    <p>Clean Stock Flashing<br>& Bootloop Recovery</p>
                     <a href="https://wa.me/8801861845006" class="tile-action-btn" target="_blank" rel="noopener"><i class="fas fa-microchip"></i> REQUEST FLASH</a>
                 </div>
             </div>
@@ -1360,7 +1365,7 @@
 
     <!-- REQUIREMENTS -->
     <section class="yellow-section">
-        <h2 class="section-title">PRE-REQUISITES &amp; REQUIREMENTS</h2>
+        <h2 class="section-title">PRE-REQUISITES & REQUIREMENTS</h2>
         <ul class="req-list">
             <li><i class="fas fa-laptop"></i> Windows PC / Laptop</li>
             <li><i class="fas fa-wifi"></i> Stable Internet Connection</li>
@@ -1389,8 +1394,8 @@
 </main>
 
 <footer>
-    <p>&copy; 2026 RIYU THE FLASHER. All Rights Reserved.</p>
-    <p>Official Xiaomi, OnePlus, RedMagic &amp; Oppo Remote Authentication &amp; Flashing Services.</p>
+    <p>© 2026 RIYU THE FLASHER. All Rights Reserved.</p>
+    <p>Official Xiaomi, OnePlus, RedMagic & Oppo Remote Authentication & Flashing Services.</p>
 </footer>
 
 <script>
@@ -1399,6 +1404,7 @@
     const sideDrawer = document.getElementById('sideDrawer');
     const overlay = document.getElementById('overlay');
     const drawerPaymentLink = document.getElementById('drawerPaymentLink');
+    const drawerHotNowLink = document.getElementById('drawerHotNowLink');
 
     function toggleDrawer() {
         sideDrawer.classList.toggle('active');
@@ -1409,6 +1415,7 @@
     closeDrawer.addEventListener('click', toggleDrawer);
     overlay.addEventListener('click', toggleDrawer);
     drawerPaymentLink.addEventListener('click', toggleDrawer);
+    drawerHotNowLink.addEventListener('click', toggleDrawer);
 
     function updateClock() {
         const now = new Date();
@@ -1419,7 +1426,7 @@
 
     const billboardPlayer = document.getElementById('billboardPlayer');
     const replayBillboardBtn = document.getElementById('replayBillboardBtn');
-    const billboardEmbedUrl = 'https://www.youtube.com/embed/ck9ghuy6lTU?autoplay=1&mute=1&loop=1&playlist=ck9ghuy6lTU&playsinline=1&rel=0';
+    const billboardEmbedUrl = 'https://www.youtube.com/embed/bE1l48qiTko?autoplay=1&mute=1&loop=1&playlist=bE1l48qiTko&playsinline=1&rel=0';
 
     replayBillboardBtn.addEventListener('click', () => {
         billboardPlayer.src = '';
@@ -1430,3 +1437,5 @@
 </script>
 </body>
 </html>
+
+```

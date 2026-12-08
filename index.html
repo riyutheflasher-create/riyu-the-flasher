@@ -997,6 +997,43 @@
             margin-bottom: 8px;
         }
 
+        /* Terms & Conditions Grid */
+        .terms-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 14px;
+        }
+
+        .terms-card {
+            background: var(--surface-elevated);
+            border: 1.5px solid rgba(251, 191, 36, 0.3);
+            border-radius: 14px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .terms-card h4 {
+            margin: 0;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--gold-bright);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .terms-card p {
+            margin: 0;
+            font-size: 12px;
+            color: #cbd5e1;
+            line-height: 1.5;
+        }
+
         /* Notice & Disclaimer Boxes */
         .disclaimer-box {
             background: rgba(245, 158, 11, 0.08);
@@ -1069,6 +1106,7 @@
     <a href="pricelist.html" class="drawer-link"><i class="fas fa-file-invoice-dollar"></i> PRICE LIST</a>
     <a href="https://t.me/RIYUAUTHSERVICES" class="drawer-link" target="_blank" rel="noopener"><i class="fab fa-telegram"></i> TELEGRAM CHANNEL</a>
     <a href="#payment" class="drawer-link" id="drawerPaymentLink"><i class="fas fa-credit-card"></i> PAYMENT METHODS</a>
+    <a href="#terms" class="drawer-link" id="drawerTermsLink"><i class="fas fa-file-contract"></i> TERMS & CONDITIONS</a>
 </nav>
 
 <div class="king-bar">
@@ -1386,6 +1424,29 @@
         </div>
     </section>
 
+    <!-- TERMS & CONDITIONS -->
+    <section id="terms" class="yellow-section">
+        <h2 class="section-title">TERMS & CONDITIONS <span class="hot-badge"><i class="fas fa-scale-balanced"></i> POLICY</span></h2>
+        <div class="terms-grid">
+            <div class="terms-card">
+                <h4><i class="fas fa-money-check-dollar"></i> Pre-Payments Only</h4>
+                <p>We only accept pre-payments. Full payment must be completed before any remote session or service work begins.</p>
+            </div>
+            <div class="terms-card">
+                <h4><i class="fas fa-rotate-left"></i> Full Refund If Work Is Not Done</h4>
+                <p>If our service work cannot be completed on our side, we refund the full service amount paid to us.</p>
+            </div>
+            <div class="terms-card">
+                <h4><i class="fas fa-plug-circle-exclamation"></i> No Refund For Client-Side Issues</h4>
+                <p>We do not issue refunds for client-side problems, including USB port issues, faulty cables, driver/PC issues, or unstable connection.</p>
+            </div>
+            <div class="terms-card">
+                <h4><i class="fas fa-shield-halved"></i> Scope & Liability Limit</h4>
+                <p>We do not refund for anything that goes wrong during work, and we only refund what the client paid us—never phone value or third-party repair costs.</p>
+            </div>
+        </div>
+    </section>
+
     <!-- RESTRICTION WARNING -->
     <div class="restriction-warning-box">
         <h3>CRITICAL NOTICE</h3>
@@ -1405,6 +1466,7 @@
     const overlay = document.getElementById('overlay');
     const drawerPaymentLink = document.getElementById('drawerPaymentLink');
     const drawerHotNowLink = document.getElementById('drawerHotNowLink');
+    const drawerTermsLink = document.getElementById('drawerTermsLink');
 
     function toggleDrawer() {
         sideDrawer.classList.toggle('active');
@@ -1416,6 +1478,7 @@
     overlay.addEventListener('click', toggleDrawer);
     drawerPaymentLink.addEventListener('click', toggleDrawer);
     drawerHotNowLink.addEventListener('click', toggleDrawer);
+    drawerTermsLink.addEventListener('click', toggleDrawer);
 
     function updateClock() {
         const now = new Date();
@@ -1437,5 +1500,3 @@
 </script>
 </body>
 </html>
-
-```
